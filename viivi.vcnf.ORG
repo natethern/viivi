@@ -2,7 +2,7 @@
 ;;	viivi.vcnf
 ;;	.viivirc
 ;;
-;;	Copyright(c) 2003-2020 ilma <ilma@viivi.io> All rights reserved.
+;;	Copyright(c) 2003- ilma <ilma@viivi.io> All rights reserved.
 ;;
 ;;	configuration file for Viivi
 ;;
@@ -31,7 +31,7 @@
 ;;	following copyright description.
 ;;	Don't modify or delete it, or Viivi does not boot.
 ;;======================================================================
-(viivi-set! viivi-copyright "Copyright(C) 2003-2022 ilma <ilma@viivi.io> All rights reserved.")
+(viivi-set! viivi-copyright "Copyright(C) 2003- ilma <ilma@viivi.io> All rights reserved.")
 
 
 ;;======================================================================

@@ -1,4 +1,4 @@
 # Viivi
 from https://www.viivi.io/
-Version 00.29.00 - expires 2023/06/01
+Version 00.39.00 - expires 2026/03/01
 run with ```faketime```
