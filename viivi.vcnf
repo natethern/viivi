@@ -1,0 +1,47 @@
+;;======================================================================
+;;	viivi.vcnf
+;;	.viivirc
+;;
+;;	Copyright(c) 2003-2020 ilma <ilma@viivi.io> All rights reserved.
+;;
+;;	configuration file for Viivi
+;;
+;;	o Any inputs/outputs concerning this file are never shown.
+;;
+;;	o The configuration files are loaded in the following order.
+;;	  The latters override the formers.
+;;		1.	${VIIVI_HOME}/viivi.vcnf	(indispensable)
+;;		2.	${HOME}/.viivirc			(optional)
+;;		3.	${HOME}/viivi.vcnf			(optional)
+;;		4.	${PWD}/.viivirc				(optional)
+;;		5.	${PWD}/viivi.vcnf			(optional)
+;;
+;;	o You can use in the configuration files only the three procedures:
+;;		viivi-set!
+;;		random-seed
+;;		transcript-on
+;;
+;;	o See Viivi User's Manual for details.
+;;======================================================================
+
+
+;;======================================================================
+;;	copyright description
+;;	Only the configuration file ${VIIVI_HOME}/viivi.vcnf must have the
+;;	following copyright description.
+;;	Don't modify or delete it, or Viivi does not boot.
+;;======================================================================
+(viivi-set! viivi-copyright "Copyright(C) 2003-2022 ilma <ilma@viivi.io> All rights reserved.")
+
+
+;;======================================================================
+;;	user settings
+;;	You can edit the lines below to modify the boot-time configurations.
+;;	The mark ";" at the head makes the line commented-out.
+;;======================================================================
+;customizing sample: Verbose-level can be 0,1,2,3,4, or 5 (default).
+(viivi-set! verbosity-bitset 15) ; replace 15 with 7 to suppress opening title
+
+
+;;	end of file
+
